@@ -1,5 +1,7 @@
 Welcome to the ProCaptchera wiki!
 
+### :droplet: :droplet: :droplet: :droplet: :droplet:
+
 ### **NOTICE:** This Wiki isn't active, and not easy-to-read (ETR) - so we recommend you to read the "README.pdf" file instead of this Wiki. :+1: 
 
 ### 1. INTEGRATION:
